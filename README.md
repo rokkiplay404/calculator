@@ -2,4 +2,5 @@
 Unknown
 
 # ChangeLog
-## v1.0 (Last)
+## v1.0 (Latеst)
+- Release
